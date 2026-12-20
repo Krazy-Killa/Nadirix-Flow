@@ -1079,6 +1079,64 @@ validated on the physical target.
   STT/TTS integration, household enrollment/authorization workflow, or
   notification channel has been selected or implemented.
 
+- **Digital Presence Engine (Concept)**
+
+  **Status:** Concept
+
+  **Phase:** Future Development (post-foundation; not scheduled)
+
+  **Objective:** Provide an optional, animated interactive assistant in the
+  Dashboard, featuring Hiigara Nightfall as the visual representation of
+  Household AI. Evolve from a living portrait to a natural, speaking digital
+  presence without making avatar availability a prerequisite for ordinary AI
+  or operational workflows.
+
+  **Prerequisites:**
+
+  - Complete the existing platform foundation and physical-target acceptance,
+    including stable inference, household account and authorization behavior,
+    service lifecycle, recovery, and the remaining core roadmap work.
+  - Establish a mature local conversational voice interface, including
+    speech-to-text (STT), text-to-speech (TTS), consent, listening-state
+    feedback, and audio retention boundaries.
+
+  **Potential development milestones:**
+
+  1. **Digital identity:** use Character Studio as the authoritative visual
+     identity reference for Hiigara Nightfall; create and validate a faithful
+     rigged model with consistent facial and anatomical proportions.
+  2. **Living presence:** introduce subtle blinking, breathing, eye movement,
+     idle motion, and expressions, beginning with a lightweight animated
+     portrait before investigating a real-time 3D renderer.
+  3. **Voice integration:** synchronize facial and mouth animation with the
+     selected voice output, including natural conversational pauses.
+  4. **Contextual behavior:** map listening, processing, speaking, idle, and
+     unavailable states to expressions and gestures driven by authoritative
+     application events.
+  5. **Persistent presence:** offer an optional Dashboard companion with
+     configurable rendering quality and resource consumption.
+
+  **Design notes:**
+
+  - Define a renderer-independent avatar state interface so a lightweight
+    portrait can later be replaced by a rigged 3D model without rewriting
+    the inference or voice backend.
+  - Prefer client-side rendering to avoid competing with local inference for
+    server GPU/VRAM resources; validate client performance, accessibility,
+    reduced-motion behavior, and a static or disabled fallback.
+  - Keep avatar presentation separate from identity, authentication, role
+    authorization, and operational authority. It must not initiate actions
+    or expose private conversations or privileged telemetry to unauthorized
+    users. Ordinary Dashboard and chat behavior must work without the avatar.
+  - Preserve the local-first architecture. Character assets, renderer,
+    animation/voice synchronization methods, and resource budgets remain
+    subject to separate design and validation.
+
+  **Implementation status:** Concept only. This is not assigned to a numbered
+  phase, scheduled for a release, or authorized for implementation. No
+  avatar model, animation system, voice synchronization, or Digital Presence
+  Engine integration exists in Nadirix Flow.
+
 - **Dual-GPU Service Separation (Concept)**
 
   **Status:** Concept
